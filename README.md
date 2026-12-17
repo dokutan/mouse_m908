@@ -77,6 +77,7 @@ Redragon M801 Sniper Pro | unsupported | 0x25a7:0xfa0a | Likely to share a proto
 Redragon M702 Phoenix | unsupported | 0x04d9:0xfc15 | See [this issue](https://github.com/dokutan/mouse_m908/issues/21)<br>Uses a different protocol
 Redragon M801 Mammoth | unsupported | 0x04d9:0xfa56 | See [this issue](https://github.com/dokutan/mouse_m908/issues/10)<br>Uses a different protocol
 Redragon M601-RGB | unsupported | 0x258a:0x1007 | Use https://github.com/so1der/m601 instead of this project<br>Uses a different and unique(?) protocol
+Redragon M811RGB-PRO Aatrox Pro<br>(sold as M811 Aatrox Wireless) | unsupported | 0x258a:0x002e (wired)<br>0x258a:0x002f (2.4G receiver) | Use https://github.com/rhayannss/redragon-m811-linux instead of this project<br>Sinowealth chip, uses HID feature reports (a different protocol)
 
 If you have a mouse with experimental support, your help is needed to improve this software. Please report your results (working and non-working software).
 
